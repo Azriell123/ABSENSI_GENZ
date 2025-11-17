@@ -1,0 +1,11 @@
+streamlit
+streamlit-webrtc
+opencv-python-headless
+numpy
+face-recognition
+dlib
+pandas
+openpyxl
+pytz
+av
+scipy

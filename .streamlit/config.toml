@@ -1,0 +1,17 @@
+# File: .streamlit/config.toml
+
+[theme]
+# Warna primer (misal: biru)
+primaryColor = "#007bff"
+
+# Background utama halaman (abu-abu muda)
+backgroundColor = "#f0f2f6"
+
+# Background sidebar (sedikit lebih terang dari main background)
+secondaryBackgroundColor = "#ffffff" # Bisa juga #f8f9fa
+
+# Warna teks utama
+textColor = "#212529"
+
+# Font (biarkan sans serif untuk tampilan modern)
+font = "sans serif"
